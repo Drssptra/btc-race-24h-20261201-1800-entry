@@ -1,0 +1,7 @@
+# btc-race-24h-20261201-1800-entry
+
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Drssptra/btc-race-24h-20261201-1800-entry/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Drssptra/btc-race-24h-20261201-1800-entry/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
+TrendRider is a cbBTC trading bot that trades the 1-minute bars-replay harness with $1,000 of paper money, catching BTC's big 24-hour moves two ways: it buys all-in when the price makes a confirmed 60-bar breakout (a new 60-bar high at least 100 bps above the close 60 bars ago) or when a genuine dip bounces (at least 140 bps below the 240-bar high and 30 bps off the 15-bar low), then exits the whole position at a 400 bps take-profit or a 130 bps trailing stop, with at most three round trips per window and all arithmetic in exact BigInt. Run it with `node main.ts`. On the kit's published dev window it made a net PnL of +$35.49 (+3.55%) in 3 trades with a maximum drawdown of 1.42%, passing the dev gate.
